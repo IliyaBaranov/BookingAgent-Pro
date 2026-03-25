@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "home": "Avaleht",
+    "services": "Teenused",
+    "dashboard": "Töölaud",
+    "login": "Logi sisse",
+    "logout": "Logi välja"
+  },
+  "hero": {
+    "title": "Kaasaegne Hambaravi",
+    "subtitle": "Teie Parima Naeratuse Nimel",
+    "description": "Kogege maailmatasemel hambaravi koos tipptehnoloogia ja hooliva meeskonnaga, kes pühendub teie suutervisele.",
+    "cta": "Broneeri Aeg",
+    "chatCta": "Vestle Assistendiga"
+  },
+  "services": {
+    "title": "Meie Teenused",
+    "subtitle": "Terviklik hambaravi, mis on kohandatud teie vajadustele",
+    "duration": "{{minutes}} min",
+    "bookNow": "Broneeri",
+    "empty": "Hetkel pole teenuseid saadaval."
+  },
+  "chat": {
+    "title": "Hambaravi Assistent",
+    "subtitle": "Küsige meilt midagi",
+    "placeholder": "Sisestage oma sõnum...",
+    "greeting": "Tere! 👋 Olen teie hambaravi assistent. Kuidas saan teid täna aidata? Saan aidata aegade broneerimisega, vastata küsimustele meie teenuste kohta või anda üldist hambaravi teavet.",
+    "typing": "Kirjutab..."
+  },
+  "dashboard": {
+    "title": "Töölaud",
+    "services": "Teenused",
+    "bookings": "Broneeringud",
+    "settings": "Seaded",
+    "analytics": "Analüütika",
+    "addService": "Lisa Teenus",
+    "editService": "Muuda Teenust",
+    "deleteService": "Kustuta Teenus",
+    "serviceName": "Teenuse Nimi",
+    "servicePrice": "Hind (€)",
+    "serviceDuration": "Kestus (min)",
+    "serviceDescription": "Kirjeldus",
+    "save": "Salvesta",
+    "cancel": "Tühista",
+    "confirmDelete": "Kas olete kindel, et soovite selle teenuse kustutada?",
+    "noBookings": "Broneeringuid pole veel.",
+    "customer": "Klient",
+    "service": "Teenus",
+    "dateTime": "Kuupäev ja Kellaaeg",
+    "status": "Staatus",
+    "systemPrompt": "Süsteemi Viip",
+    "chatMode": "Vestluse Režiim",
+    "infoOnly": "Ainult Info",
+    "fullBooking": "Täielik Broneerimine",
+    "settingsSaved": "Seaded salvestatud!",
+    "bookingsPerDay": "Broneeringud Päevas",
+    "topServices": "Populaarsed Teenused",
+    "totalBookings": "Broneeringud Kokku",
+    "revenue": "Tulu",
+    "actions": "Tegevused"
+  },
+  "auth": {
+    "login": "Logi Sisse",
+    "email": "E-post",
+    "password": "Parool",
+    "loginButton": "Logi Sisse",
+    "loginDesc": "Logige sisse, et pääseda töölaudale",
+    "invalidCredentials": "Valed andmed. Kasutage admin@clinic.com / admin123",
+    "loggedIn": "Edukalt sisse logitud!",
+    "loggedOut": "Edukalt välja logitud!"
+  },
+  "footer": {
+    "text": "Ehitatud AI Web Session 2026, BookingAgent Pro, Üliõpilane: <STUDENT_NAME>, Meeskond: <TEAM_SLUG>"
+  },
+  "common": {
+    "loading": "Laadimine...",
+    "error": "Midagi läks valesti",
+    "success": "Õnnestus!"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "hero": {
+    "title": "Modern Dental Care",
+    "subtitle": "for Your Best Smile",
+    "description": "Experience world-class dental care with cutting-edge technology and a compassionate team dedicated to your oral health.",
+    "cta": "Book Appointment",
+    "chatCta": "Chat with Assistant"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive dental care tailored to your needs",
+    "duration": "{{minutes}} min",
+    "bookNow": "Book Now",
+    "empty": "No services available at the moment."
+  },
+  "chat": {
+    "title": "Dental Assistant",
+    "subtitle": "Ask us anything",
+    "placeholder": "Type your message...",
+    "greeting": "Hello! 👋 I'm your dental assistant. How can I help you today? I can help with booking appointments, answering questions about our services, or providing general dental care information.",
+    "typing": "Typing..."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "services": "Services",
+    "bookings": "Bookings",
+    "settings": "Settings",
+    "analytics": "Analytics",
+    "addService": "Add Service",
+    "editService": "Edit Service",
+    "deleteService": "Delete Service",
+    "serviceName": "Service Name",
+    "servicePrice": "Price (€)",
+    "serviceDuration": "Duration (min)",
+    "serviceDescription": "Description",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirmDelete": "Are you sure you want to delete this service?",
+    "noBookings": "No bookings yet.",
+    "customer": "Customer",
+    "service": "Service",
+    "dateTime": "Date & Time",
+    "status": "Status",
+    "systemPrompt": "System Prompt",
+    "chatMode": "Chat Mode",
+    "infoOnly": "Information Only",
+    "fullBooking": "Full Booking",
+    "settingsSaved": "Settings saved successfully!",
+    "bookingsPerDay": "Bookings Per Day",
+    "topServices": "Top Services",
+    "totalBookings": "Total Bookings",
+    "revenue": "Revenue",
+    "actions": "Actions"
+  },
+  "auth": {
+    "login": "Login",
+    "email": "Email",
+    "password": "Password",
+    "loginButton": "Sign In",
+    "loginDesc": "Sign in to access the dashboard",
+    "invalidCredentials": "Invalid credentials. Use admin@clinic.com / admin123",
+    "loggedIn": "Logged in successfully!",
+    "loggedOut": "Logged out successfully!"
+  },
+  "footer": {
+    "text": "Built in AI Web Session 2026, BookingAgent Pro, Student: <STUDENT_NAME>, Team: <TEAM_SLUG>"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "success": "Success!"
+  }
+}
