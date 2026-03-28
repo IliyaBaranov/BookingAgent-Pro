@@ -70,7 +70,7 @@
     "loggedOut": "Edukalt välja logitud!"
   },
   "footer": {
-    "text": "Ehitatud AI Web Session 2026, BookingAgent Pro, Üliõpilane: <STUDENT_NAME>, Meeskond: <TEAM_SLUG>"
+    "text": "Ehitatud AI Web Session 2026, BookingAgent Pro, Üliõpilane: {{studentName}}, Meeskond: {{teamSlug}}"
   },
   "common": {
     "loading": "Laadimine...",

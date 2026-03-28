@@ -70,7 +70,7 @@
     "loggedOut": "Logged out successfully!"
   },
   "footer": {
-    "text": "Built in AI Web Session 2026, BookingAgent Pro, Student: <STUDENT_NAME>, Team: <TEAM_SLUG>"
+    "text": "Built in AI Web Session 2026, BookingAgent Pro, Student: {{studentName}}, Team: {{teamSlug}}"
   },
   "common": {
     "loading": "Loading...",
